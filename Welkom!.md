@@ -1,6 +1,7 @@
 Welkom op de wiki van de Werkgroep Authentieke Gegevensbronnen!
 
-Op deze wiki vind je volgende informatie terug:
+Deze wiki dient om gebruikers een inzicht te geven over de technische werking van het register. Je vindt er volgende informatie terug:
 - Een nieuwe bron publiceren op het register
 - Informatie van een bestaande bron aanpassen
 - Een nieuw document toevoegen aan een bestaande bron
+- Technisch: hoe komt de bron op het register terecht?
