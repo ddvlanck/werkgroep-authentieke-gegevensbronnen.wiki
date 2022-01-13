@@ -11,11 +11,12 @@ Elke bron heeft zijn eigen directory waarin de configuratie en de bijhorende doc
 In deze directory heeft elke bron zijn eigen directory met daarin een configuratiebestand, een Markdown-bestand met een korte beschrjving van de bron en een directory waar alle documenten relevant voor de bron opgeslagen kunnen worden.
 
 ![Overzicht directory van een bron](https://github.com/ddvlanck/werkgroep-authentieke-gegevensbronnen/blob/master/images/overzicht-directory-agb-bron.PNG)
+
 *Inhoud van de directory van een bron → Het configuratiebestand (configuratie.json), de beschrijving (beschrijving.md) en de directory 'documenten' met nul of meerdere documenten voor de bron*
 
 ## Het configuratiebestand
 
-Om een bron te publiceren op het register dient een configuratiebestand met de naam `configuratie.json`. Het configuratiebestand is een JSON-bestand en moet volgende velden bevatten:
+Om een bron te publiceren op het register dient een configuratiebestand met de naam `configuratie.json` aanwezig te zijn. Het configuratiebestand is een JSON-bestand en moet volgende velden bevatten:
 ### `naam`
 De naam van de bron zoals ze gepubliceerd dient te worden op het register
 
@@ -141,6 +142,7 @@ Er zijn twee mogelijkheden om al het nodige toe te voegen aan GitHub
 Indien je voor deze optie kiest, maak je best eerst het configuratiebestand aan en doe je als volgt
 - Navigeer naar de directory `bronnen`
 - Rechtsboven vind je en klik je op de knop 'Add file' > 'Create new file'.
+
 ![](https://github.com/ddvlanck/werkgroep-authentieke-gegevensbronnen/blob/master/images/add-file-github.PNG)
 
 - Bovenaan kan je nu het pad configureren → Je geeft als eerste de naam in van de nieuwe bron en sluit af met een forward slash (`/`).
@@ -162,7 +164,7 @@ De gebruiker kan er ook voor kiezen om lokaal deze structuur op te bouwen. Hierv
 - Een Markdown-bestand met een (korte) beschrijving van de bron. Bij voorkeur heeft dit bestand de naam `beschrijving.md`. De gekozen naam moet overgenomen worden in het configuratiebestand bij het veld `beschrijving`. 
 - Een directory met naam `documenten`, waarin alle relevante documenten van deze bron geplaatst worden.
 
-Eenmaal alle nodige zaken aanwezig zijn in deze directory surft de gebruiker naar de [repository voor authentieke gegevensbronnen](https://github.com/informatievlaanderen/werkgroep-authentieke-gegevensbronnen). In deze repository klikt hij op de map `bronnen`. Rechtsboven ziet de gebruiker selecteert de gebruiker 'Add file' > 'Upload files'. Vervolgens kan de gebruiker één of meer bestanden uploaden.
+Eenmaal alle nodige zaken aanwezig zijn in deze directory surft de gebruiker naar de [repository voor authentieke gegevensbronnen](https://github.com/informatievlaanderen/werkgroep-authentieke-gegevensbronnen). In deze repository klikt hij op de map `bronnen`. Rechtsboven selecteert de gebruiker 'Add file' > 'Upload files'. Vervolgens kan de gebruiker één of meer bestanden uploaden.
 
 **Het is belangrijk dat de gebruiker de *directory* naar dit upload-veld sleept! Dit zal ervoor zorgen dat het pad meteen juist staat.** 
 
