@@ -154,3 +154,17 @@ Het pad moet er nu als volgt uit zien:
 
 ![](https://github.com/ddvlanck/werkgroep-authentieke-gegevensbronnen/blob/master/images/overzicht-toevoegen-configuratie.PNG)
 *Overzicht bij het aanmaken van het configuratiebestand via GitHub. Bovenaan staat het geconfigureerde pad, namelijk `/bronnen/{naam-nieuwe-bron}/configuratie.json`. In het midden staat de inhoud van het configuratiebestand in JSON-formaat en onderaan de knop 'Commit new file' om het bestand toe te voegen op GitHub.*
+
+### Lokaal aanmaken en uploaden naar GitHub
+
+De gebruiker kan er ook voor kiezen om lokaal deze structuur op te bouwen. Hiervoor maakt de gebruiker op zijn computer een directory (map) aan met de naam van de bron, bijvoorbeeld nieuwe-test-bron. Houdt hierbij rekening om geen hoofdletters te gebruiken. In deze directory moeten volgende zaken aanwezig zijn:
+- Een confguratiebestand met de naam `configuratie.json`
+- Een Markdown-bestand met een (korte) beschrijving van de bron. Bij voorkeur heeft dit bestand de naam `beschrijving.md`. De gekozen naam moet overgenomen worden in het configuratiebestand bij het veld `beschrijving`. 
+- Een directory met naam `documenten`, waarin alle relevante documenten van deze bron geplaatst worden.
+
+Eenmaal alle nodige zaken aanwezig zijn in deze directory surft de gebruiker naar de [repository voor authentieke gegevensbronnen](https://github.com/informatievlaanderen/werkgroep-authentieke-gegevensbronnen). In deze repository klikt hij op de map `bronnen`. Rechtsboven ziet de gebruiker selecteert de gebruiker 'Add file' > 'Upload files'. Vervolgens kan de gebruiker één of meer bestanden uploaden.
+
+**Het is belangrijk dat de gebruiker de *directory* naar dit upload-veld sleept! Dit zal ervoor zorgen dat het pad meteen juist staat.** 
+
+![](https://github.com/ddvlanck/werkgroep-authentieke-gegevensbronnen/blob/master/images/upload.PNG)
+*Om een nieuwe bron toe te voegen moet gebruiker **de volledige directory slepen naar het upload-veld**. Dit zal ervoor zorgen dat het pad onmiddellijk juist staat. Individueel uploaden van files zal echter voor een niet correcte werking van de website zorgen.*
