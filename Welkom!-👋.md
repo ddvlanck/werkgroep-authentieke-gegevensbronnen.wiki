@@ -1,5 +1,5 @@
 Welkom op de wiki van de Werkgroep Authentieke Gegevensbronnen!
-> Register voor authentieke gegevensbronnen kan bezocht worden via [https://data.vlaanderen.be/agb-register](https://data.vlaanderen.be/agb-register)
+> Register voor authentieke gegevensbronnen kan bezocht worden via [https://data.vlaanderen.be/authentieke_gegevensbronnen](https://data.vlaanderen.be/authentieke_gegevensbronnen)
 
 Deze wiki dient om gebruikers een inzicht te geven over de technische werking van het register. Je vindt er volgende informatie terug:
 - [Een nieuwe bron publiceren op het register](https://github.com/ddvlanck/werkgroep-authentieke-gegevensbronnen/wiki/%E2%9E%95--Een-nieuwe-bron-toevoegen-aan-het-register)
