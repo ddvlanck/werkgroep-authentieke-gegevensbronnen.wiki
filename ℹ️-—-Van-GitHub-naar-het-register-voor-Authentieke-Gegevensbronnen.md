@@ -10,5 +10,5 @@ Daarna doet CircleCI een checkout naar de branch `website` en worden alle tijdel
 
 Dit proces is heel eenvoudig en zal de ganse website opnieuw compileren en vervolgens de *build* pushen naar de Azure Cloud Storage van OSLO. De proxy die OSLO hanteert controleert periodiek of de *build* is gewijzigd. Zo ja, dan worden deze nieuwe build ingeladen en worden de wijzigingen zichtbaar op de website.
 
-![](https://github.com/ddvlanck/werkgroep-authentieke-gegevensbronnen/blob/master/images/ci-ci.PNG)
+![](https://github.com/informatievlaanderen/werkgroep-authentieke-gegevensbronnen/blob/master/images/ci-ci.PNG)
 *Overzicht van het CI/CD-proces die nieuwe wijzigingen in de directory *bronnen* detecteert, de nodige bestanden aanpast, kopieert en pusht naar de branch waar de website wordt gebouwd.*
